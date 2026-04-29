@@ -231,7 +231,7 @@
       </a>
     </li>
 
-    <li class="menu-item">
+     <li class="menu-item {{ Route::is('admin.laporan.penjualan*') ? 'active' : '' }}">
       <a href="{{ route('admin.laporan.penjualan') }}" class="menu-link">
         <i class="menu-icon tf-icons bx bx-collection"></i>
         <div>Laporan</div>
@@ -459,7 +459,7 @@ Admin
 
     <!-- Place this tag in your head or just before your close body tag. -->
     <script async defer src="https://buttons.github.io/buttons.js"></script>
-    
+
     <script>
         setTimeout(() => {
             document.querySelectorAll('.toast').forEach(toast => {
