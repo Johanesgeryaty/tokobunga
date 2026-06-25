@@ -174,7 +174,7 @@
                 </svg>
               </span>
               <span>
-                <img src="{{ asset('backend/images/Logo FIORE.png') }}" alt="" width="100">
+                <img src="{{ asset('backend/images/Logo Florina.png') }}" alt="" width="150">
               </span>
             </a>
 

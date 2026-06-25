@@ -132,7 +132,7 @@
                     </svg>
                   </span>
                   <span class="fw-bolder">
-                <img src="{{ asset('backend/images/Logo FIORE.png') }}" alt="" width="100">
+                <img src="{{ asset('backend/images/Logo Florina.png') }}" alt="" width="100">
                   </span>
                 </a>
               </div>
